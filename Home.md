@@ -1,5 +1,5 @@
 * Spring cloud 微服务架构
- 集成一下几个模块:
+ 集成以下几个模块:
 ***
 1、Eureka 注册中心，discover模块
 
@@ -13,3 +13,6 @@ https://github.com/yanglangfei/cloud-config
 5、集成 task 定时任务模块
 
 6、集成 spring boot admin 和 burbine 监控模块
+
+7、rabbitMQ 消息
+
