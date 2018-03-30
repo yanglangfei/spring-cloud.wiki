@@ -16,3 +16,5 @@ https://github.com/yanglangfei/cloud-config
 
 7、rabbitMQ 消息
 
+8、mysql 一主多从
+
